@@ -16,7 +16,6 @@ This responsive portfolio introduces my background as a Bachelor of Science in C
 - `index.html` — Semantic HTML5 structure covering Home, About, Skills & Toolkit, Projects, Training & Career Goals, and Contact.
 - `style.css` — External CSS3 stylesheet using CSS variables, Flexbox, CSS Grid, light/dark themes, and responsive breakpoints for phone and laptop screens.
 - `script.js` — Vanilla JavaScript providing light/dark mode toggling, mobile navigation drawer controls, one-click email copying, and client-side contact form validation.
-- `profile.jpg` — Portrait image displayed in the About section with descriptive `alt` text.
 - `README.md` — Project documentation and live deployment links.
 
 ## Contact

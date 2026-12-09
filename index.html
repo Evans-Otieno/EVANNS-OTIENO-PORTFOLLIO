@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evance Otieno | Portfolio — Security, Forensics &amp; Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand">
+        <span class="brand-badge">EO</span>
+        <span class="brand-name">Evance Otieno</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#training" class="nav-link">Training &amp; Goals</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Switch color theme" title="Toggle Light/Dark Mode">
+          &#9790;
+        </button>
+        <a href="#contact" class="btn btn-primary btn-sm">Let's connect &#8599;</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME SECTION -->
+    <section id="home" class="section hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">Welcome, I'm</p>
+            <h1 class="hero-title">Evance<br>Otieno</h1>
+            <p class="hero-subtitle">Computer Security &amp; Forensics Undergraduate</p>
+            <p class="hero-desc">
+              Building clean, responsive web interfaces while learning how networks behave, where systems break, and how digital evidence is preserved.
+            </p>
+
+            <div class="tag-row">
+              <span class="pill-tag">Digital Forensics</span>
+              <span class="pill-tag">Network Security</span>
+              <span class="pill-tag">Web Technologies</span>
+            </div>
+
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-primary">Explore projects &#8599;</a>
+              <a href="#contact" class="btn btn-secondary">Get in touch &#8595;</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="shield-card">
+              <div class="floating-orb" aria-hidden="true"></div>
+              <div class="status-pill top-left">
+                <span class="status-dot"></span> Integrity &amp; chain of custody
+              </div>
+
+              <div class="radar-ring">
+                <svg class="shield-svg" viewBox="0 0 120 140" role="img" aria-label="Security shield emblem">
+                  <defs>
+                    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#3b5bdb" />
+                      <stop offset="100%" stop-color="#228be6" />
+                    </linearGradient>
+                  </defs>
+                  <path d="M60 10 L110 30 V68 C110 102 88 124 60 134 C32 124 10 102 10 68 V30 L60 10 Z" fill="url(#shieldGrad)" />
+                  <circle cx="60" cy="60" r="11" fill="#ffffff" />
+                  <rect x="55" y="66" width="10" height="24" rx="4" fill="#ffffff" />
+                </svg>
+              </div>
+
+              <div class="status-pill bottom-left">
+                Lab-tested &amp; documented
+              </div>
+
+              <div class="stat-badge bottom-right">
+                <strong>ICB 3215</strong>
+                <span>Web App Tech</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-4 hero-pillars">
+          <div class="bento-card pillar-card">
+            <span class="step-num">01</span>
+            <h3>Defensive thinking</h3>
+          </div>
+          <div class="bento-card pillar-card">
+            <span class="step-num">02</span>
+            <h3>Forensic discipline</h3>
+          </div>
+          <div class="bento-card pillar-card">
+            <span class="step-num">03</span>
+            <h3>Structured modeling</h3>
+          </div>
+          <div class="bento-card pillar-card">
+            <span class="step-num">04</span>
+            <h3>Hands-on builds</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION (With Portrait Photo) -->
+    <section id="about" class="section">
+      <div class="container">
+        <p class="eyebrow">About</p>
+        <h2 class="section-title">Connecting security awareness with practical web engineering.</h2>
+
+        <div class="about-grid">
+          <div class="bento-card profile-card">
+            <img src="profile.jpg" alt="Portrait of Evance Otieno, Computer Security and Forensics student" class="profile-photo">
+            <span class="profile-badge">EO</span>
+            <p class="profile-caption">Evance Otieno &bull; BSc Computer Security &amp; Forensics &bull; JOOUST</p>
+          </div>
+
+          <div class="bento-card about-details">
+            <p>
+              I am an undergraduate student at <strong>Jaramogi Oginga Odinga University of Science and Technology (JOOUST)</strong> focusing on computer security, digital forensics, and web application development. My approach centers on writing clear code while understanding the underlying network traffic, operating system behavior, and forensic artifacts involved.
+            </p>
+            <h3>Academic &amp; Lab Focus</h3>
+            <p class="muted-text">
+              Beyond front-end web pages, I practice acquiring virtual machine disk images with FTK Imager, inspecting traffic in Wireshark, designing topologies in Cisco Packet Tracer, and mapping workflows through system modeling diagrams.
+            </p>
+
+            <div class="metrics-row">
+              <div class="metric-item">
+                <strong>JOOUST</strong>
+                <span>Security &amp; Forensics</span>
+              </div>
+              <div class="metric-item">
+                <strong>Group 6</strong>
+                <span>Cafeteria Web Project</span>
+              </div>
+              <div class="metric-item">
+                <strong>100%</strong>
+                <span>Hand-Coded HTML/CSS/JS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS & TOOLKIT SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <p class="eyebrow">Capabilities</p>
+        <h2 class="section-title">Core areas of study and everyday tools.</h2>
+
+        <div class="grid-4 skills-grid">
+          <article class="bento-card skill-card">
+            <div class="card-icon" aria-hidden="true">&#128737;</div>
+            <h3>Security &amp; Threats</h3>
+            <p>Understanding common attack surfaces, access controls, computer ethics, and defensive safeguards.</p>
+            <div class="mini-tags">
+              <span>Threat awareness</span>
+              <span>Access control</span>
+              <span>Ethics &amp; law</span>
+            </div>
+          </article>
+
+          <article class="bento-card skill-card">
+            <div class="card-icon" aria-hidden="true">&#128269;</div>
+            <h3>Disk &amp; Digital Forensics</h3>
+            <p>Working with disk structure concepts, forensic image acquisition, and verifiable investigation steps.</p>
+            <div class="mini-tags">
+              <span>Disk architecture</span>
+              <span>FTK Imager</span>
+              <span>Evidence care</span>
+            </div>
+          </article>
+
+          <article class="bento-card skill-card">
+            <div class="card-icon" aria-hidden="true">&lt;/&gt;</div>
+            <h3>Web &amp; Scripting</h3>
+            <p>Structuring semantic pages, responsive layouts, interactive browser behavior, and Python scripts.</p>
+            <div class="mini-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Python</span>
+            </div>
+          </article>
+
+          <article class="bento-card skill-card">
+            <div class="card-icon" aria-hidden="true">&#127760;</div>
+            <h3>Networks &amp; Systems</h3>
+            <p>Tracing TCP/IP communication, simulating routed networks, and running isolated virtual lab environments.</p>
+            <div class="mini-tags">
+              <span>TCP/IP</span>
+              <span>Wireshark</span>
+              <span>Packet Tracer</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="toolkit-block">
+          <p class="eyebrow">Toolkit</p>
+          <h3 class="subsection-title">Software and lab utilities in my workflow.</h3>
+          <div class="grid-6 tools-grid">
+            <div class="bento-card tool-card">
+              <strong>VS Code</strong>
+              <span>Web &amp; code editing</span>
+            </div>
+            <div class="bento-card tool-card">
+              <strong>GitHub</strong>
+              <span>Repos &amp; Pages hosting</span>
+            </div>
+            <div class="bento-card tool-card">
+              <strong>VirtualBox</strong>
+              <span>VM lab environments</span>
+            </div>
+            <div class="bento-card tool-card">
+              <strong>FTK Imager</strong>
+              <span>Forensic imaging</span>
+            </div>
+            <div class="bento-card tool-card">
+              <strong>Wireshark</strong>
+              <span>Packet inspection</span>
+            </div>
+            <div class="bento-card tool-card">
+              <strong>Packet Tracer</strong>
+              <span>Network simulation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+      <div class="container">
+        <p class="eyebrow">Projects</p>
+        <h2 class="section-title">Group coursework and personal builds.</h2>
+        <p class="section-lead">Links to my collaborative ICB 3215 repository and GitHub profile.</p>
+
+        <div class="grid-2 projects-grid">
+          <article class="bento-card project-card">
+            <div class="project-top">
+              <div class="card-icon" aria-hidden="true">&#127869;</div>
+              <span class="pill-tag">Group 6 &bull; ICB 3215</span>
+            </div>
+            <h3>ICB3215 Group 6 Cafeteria Project</h3>
+            <p>
+              Team web application repository developed with Group 6 for Web Application Technologies at JOOUST, organizing cafeteria features and shared code contributions.
+            </p>
+            <div class="mini-tags">
+              <span>Web Application</span>
+              <span>Group Collaboration</span>
+              <span>Git &amp; GitHub</span>
+            </div>
+            <p class="project-outcome">
+              <strong>Value:</strong> Practiced coordinating multi-contributor code, reviewing changes, and maintaining a shared repository.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/jooust-group-6/ICB3215-GROUP-6-CAFETERIA" target="_blank" rel="noopener noreferrer" class="text-link">
+                Open Cafeteria Repository &#8599;
+              </a>
+            </div>
+          </article>
+
+          <article class="bento-card project-card">
+            <div class="project-top">
+              <div class="card-icon" aria-hidden="true">&#128640;</div>
+              <span class="pill-tag">Individual &bull; GitHub Pages</span>
+            </div>
+            <h3>Personal Portfolio Website</h3>
+            <p>
+              Custom-built portfolio site using plain HTML5, one external stylesheet, and vanilla JavaScript for theme switching, mobile navigation, and form validation.
+            </p>
+            <div class="mini-tags">
+              <span>Plain HTML</span>
+              <span>External CSS</span>
+              <span>Vanilla JS</span>
+            </div>
+            <p class="project-outcome">
+              <strong>Value:</strong> Built without templates or frameworks so every line of markup, styling, and script is clear and maintainable.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/evans-otieno" target="_blank" rel="noopener noreferrer" class="text-link">
+                View GitHub Account (@evans-otieno) &#8599;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. CERTIFICATIONS & TRAINING + 2. CAREER GOALS + 3. INDUSTRIAL ATTACHMENT + 4. AREAS OF INTEREST -->
+    <section id="training" class="section">
+      <div class="container">
+        <p class="eyebrow">Growth &amp; Direction</p>
+        <h2 class="section-title">Training, career goals, attachment readiness, and focus areas.</h2>
+
+        <div class="grid-2 extra-grid">
+          <!-- 1. Certifications and Professional Training -->
+          <article class="bento-card detail-card">
+            <div class="card-icon" aria-hidden="true">&#127891;</div>
+            <h3>1. Certifications and Professional Training</h3>
+            <p class="muted-text">
+              My training combines university coursework at JOOUST with structured networking and hands-on security/forensics practice. Through Cisco Networking Academy (NetAcad) resources and practical lab sessions, I have worked with network simulation, packet capture, virtual machine environments, and disk image acquisition. I am steadily expanding my portfolio of formal industry credentials and short technical courses in networking, cybersecurity fundamentals, and web development.
+            </p>
+            <div class="mini-tags">
+              <span>Cisco NetAcad Practice</span>
+              <span>Packet Tracer &amp; Wireshark</span>
+              <span>FTK Imager Labs</span>
+              <span>Continuous Upskilling</span>
+            </div>
+          </article>
+
+          <!-- 2. Career Goals and Professional Development -->
+          <article class="bento-card detail-card">
+            <div class="card-icon" aria-hidden="true">&#127919;</div>
+            <h3>2. Career Goals and Professional Development</h3>
+            <p class="muted-text">
+              My long-term goal is to grow into a capable cybersecurity and digital forensics practitioner who also understands how modern web applications are designed and defended. In the near term, I aim to strengthen my skills in network administration, incident investigation, secure coding practices, and technical reporting while building real-world projects on GitHub and earning recognized security certifications.
+            </p>
+            <div class="mini-tags">
+              <span>Cybersecurity &amp; Forensics</span>
+              <span>Secure Web Engineering</span>
+              <span>Incident Investigation</span>
+              <span>Technical Documentation</span>
+            </div>
+          </article>
+
+          <!-- 3. Industrial Attachment -->
+          <article class="bento-card detail-card">
+            <div class="card-icon" aria-hidden="true">&#128188;</div>
+            <h3>3. Industrial Attachment</h3>
+            <p class="muted-text">
+              As a BSc Computer Security and Forensics student at JOOUST, industrial attachment is a key bridge between classroom theory and live organizational operations. I am prepared to contribute across IT support, network administration, basic security monitoring, digital evidence handling, or web application tasks—learning established procedures, documenting findings accurately, and collaborating reliably with technical teams.
+            </p>
+            <div class="mini-tags">
+              <span>IT &amp; Network Support</span>
+              <span>Security Operations</span>
+              <span>Team Collaboration</span>
+              <span>Workplace Readiness</span>
+            </div>
+          </article>
+
+          <!-- 4. Areas of Interest -->
+          <article class="bento-card detail-card">
+            <div class="card-icon" aria-hidden="true">&#128161;</div>
+            <h3>4. Areas of Interest</h3>
+            <p class="muted-text">
+              I am particularly drawn to digital forensics and disk/log analysis, TCP/IP network security and traffic inspection, threat detection and defense, system analysis and modeling (DFDs, ERDs, and workflows), and building responsive, accessible web applications with HTML, CSS, and JavaScript.
+            </p>
+            <div class="mini-tags">
+              <span>Digital Forensics</span>
+              <span>Network Traffic Analysis</span>
+              <span>Threat Defense</span>
+              <span>System Modeling</span>
+              <span>Web Applications</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Learning Progression -->
+        <div class="methodology-block">
+          <p class="eyebrow">Progression</p>
+          <h3 class="subsection-title">Six steps I follow when building or investigating.</h3>
+          <div class="grid-3 steps-grid">
+            <div class="bento-card step-card">
+              <span class="step-label">Step 1</span>
+              <h4>Inspect</h4>
+              <p>Check the baseline state, error messages, or system behavior before making changes.</p>
+            </div>
+            <div class="bento-card step-card">
+              <span class="step-label">Step 2</span>
+              <h4>Look up</h4>
+              <p>Consult official documentation, standards, and course notes to verify concepts.</p>
+            </div>
+            <div class="bento-card step-card">
+              <span class="step-label">Step 3</span>
+              <h4>Diagnose</h4>
+              <p>Narrow down root causes using logs, packet traces, or layout checks.</p>
+            </div>
+            <div class="bento-card step-card">
+              <span class="step-label">Step 4</span>
+              <h4>Implement</h4>
+              <p>Write clean, modular code with clear labels, readable colors, and sensible defaults.</p>
+            </div>
+            <div class="bento-card step-card">
+              <span class="step-label">Step 5</span>
+              <h4>Verify</h4>
+              <p>Test across screen sizes, interactive states, and invalid form inputs.</p>
+            </div>
+            <div class="bento-card step-card">
+              <span class="step-label">Step 6</span>
+              <h4>Refine</h4>
+              <p>Clean up rough edges and update documentation for future readers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h2 class="section-title">Reach out for projects, inquiries, or attachment.</h2>
+
+        <div class="contact-grid">
+          <div class="bento-card contact-info">
+            <h3>Contact Details</h3>
+            <p class="muted-text">
+              Connect directly by email, phone/WhatsApp, GitHub, or LinkedIn.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <strong>Email</strong>
+                <div class="inline-contact">
+                  <a href="mailto:e6807200@gmail.com">e6807200@gmail.com</a>
+                  <button type="button" class="copy-btn" id="copyEmailBtn">Copy</button>
+                </div>
+                <small class="copy-status" id="copyStatus" aria-live="polite"></small>
+              </li>
+              <li>
+                <strong>Phone / WhatsApp</strong>
+                <a href="tel:+254706437888">0706 437888</a>
+              </li>
+              <li>
+                <strong>GitHub</strong>
+                <a href="https://github.com/evans-otieno" target="_blank" rel="noopener noreferrer">https://github.com/evans-otieno</a>
+              </li>
+              <li>
+                <strong>LinkedIn</strong>
+                <a href="https://www.linkedin.com/in/evance-otieno-148b36356/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/evance-otieno-148b36356/</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bento-card contact-form-card">
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="fullName">Your Name</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Enter your name" required>
+                <small class="error-msg" id="nameError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="emailAddress">Your Email</label>
+                <input type="email" id="emailAddress" name="emailAddress" placeholder="name@example.com" required>
+                <small class="error-msg" id="emailError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Topic</label>
+                <input type="text" id="subject" name="subject" placeholder="What is this regarding?" required>
+                <small class="error-msg" id="subjectError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+                <small class="error-msg" id="messageError"></small>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Validate &amp; Submit &#8599;</button>
+              <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Evance Otieno &bull; 0706 437888 &bull; e6807200@gmail.com</p>
+      <div class="footer-links">
+        <a href="https://github.com/evans-otieno" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/evance-otieno-148b36356/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/jooust-group-6/ICB3215-GROUP-6-CAFETERIA" target="_blank" rel="noopener noreferrer">Group 6 Repo</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

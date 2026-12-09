@@ -451,7 +451,7 @@ ul {
   font-weight: 700;
 }
 
-/* About & Portrait Card */
+/* About & Monogram Card */
 .about-grid {
   display: grid;
   grid-template-columns: 0.8fr 1.2fr;
@@ -459,38 +459,29 @@ ul {
   margin-top: 24px;
 }
 
-.profile-card {
+.monogram-card {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
   background: linear-gradient(160deg, var(--bg-card), var(--bg-card-subtle));
-  gap: 14px;
+  min-height: 280px;
 }
 
-.profile-photo {
-  width: 175px;
-  height: 175px;
-  object-fit: cover;
-  object-position: top;
-  border-radius: 50%;
-  border: 3px solid var(--accent-blue);
-  box-shadow: var(--shadow-soft);
-}
-
-.profile-badge {
+.monogram-text {
   font-family: Georgia, "Times New Roman", serif;
   font-style: italic;
-  font-size: 1.5rem;
+  font-size: 4.5rem;
   color: var(--accent-blue);
-  line-height: 1.1;
+  line-height: 1;
+  margin-bottom: 16px;
 }
 
-.profile-caption {
+.monogram-caption {
   font-size: 0.85rem;
   color: var(--text-muted);
-  max-width: 250px;
+  max-width: 240px;
 }
 
 .about-details h3 {
